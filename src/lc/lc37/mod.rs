@@ -79,3 +79,4 @@ pub mod lc_3794;
 pub mod lc_3795;
 pub mod lc_3796;
 pub mod lc_3797;
+pub mod lc_3798;
