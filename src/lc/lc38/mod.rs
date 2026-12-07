@@ -4,6 +4,7 @@ pub mod lc_3803;
 pub mod lc_3804;
 pub mod lc_3805;
 pub mod lc_3806;
+pub mod lc_3809;
 pub mod lc_3812;
 pub mod lc_3816;
 pub mod lc_3821;
