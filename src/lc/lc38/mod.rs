@@ -12,6 +12,7 @@ pub mod lc_3813;
 pub mod lc_3814;
 pub mod lc_3815;
 pub mod lc_3816;
+pub mod lc_3818;
 pub mod lc_3821;
 pub mod lc_3826;
 pub mod lc_3830;
