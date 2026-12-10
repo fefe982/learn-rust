@@ -1,6 +1,6 @@
 // https://leetcode.com/problems/design-auction-system/
 // 3815. Design Auction System
-struct AuctionSystem {
+pub struct AuctionSystem {
     bid: std::collections::HashMap<(i32, i32), i32>,
     high: std::collections::HashMap<i32, std::collections::BinaryHeap<(i32, i32)>>,
 }
@@ -10,14 +10,14 @@ struct AuctionSystem {
  * If you need a mutable reference, change it to `&mut self` instead.
  */
 impl AuctionSystem {
-    fn new() -> Self {
+    pub fn new() -> Self {
         Self {
             bid: std::collections::HashMap::new(),
             high: std::collections::HashMap::new(),
         }
     }
 
-    fn add_bid(&mut self, user_id: i32, item_id: i32, bid_amount: i32) {
+    pub fn add_bid(&mut self, user_id: i32, item_id: i32, bid_amount: i32) {
         self.bid.insert((user_id, item_id), bid_amount);
         self.high
             .entry(item_id)
@@ -25,15 +25,15 @@ impl AuctionSystem {
             .push((bid_amount, user_id));
     }
 
-    fn update_bid(&mut self, user_id: i32, item_id: i32, new_amount: i32) {
+    pub fn update_bid(&mut self, user_id: i32, item_id: i32, new_amount: i32) {
         self.add_bid(user_id, item_id, new_amount);
     }
 
-    fn remove_bid(&mut self, user_id: i32, item_id: i32) {
+    pub fn remove_bid(&mut self, user_id: i32, item_id: i32) {
         self.bid.remove(&(user_id, item_id));
     }
 
-    fn get_highest_bidder(&mut self, item_id: i32) -> i32 {
+    pub fn get_highest_bidder(&mut self, item_id: i32) -> i32 {
         if let Some(heap) = self.high.get_mut(&item_id) {
             while let Some(&(bid_amount, user_id)) = heap.peek() {
                 if let Some(&actual_bid) = self.bid.get(&(user_id, item_id)) {
