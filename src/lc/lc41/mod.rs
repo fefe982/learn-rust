@@ -7,3 +7,4 @@ pub mod lc_4123;
 pub mod lc_4128;
 pub mod lc_4133;
 pub mod lc_4137;
+pub mod lc_4142;
