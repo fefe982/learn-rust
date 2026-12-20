@@ -9,3 +9,4 @@ pub mod lc_4133;
 pub mod lc_4137;
 pub mod lc_4142;
 pub mod lc_4147;
+pub mod lc_4151;
