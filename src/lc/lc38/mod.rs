@@ -44,6 +44,7 @@ pub mod lc_3852;
 pub mod lc_3853;
 pub mod lc_3854;
 pub mod lc_3855;
+pub mod lc_3856;
 pub mod lc_3859;
 pub mod lc_3863;
 pub mod lc_3864;
