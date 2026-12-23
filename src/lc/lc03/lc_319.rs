@@ -1,6 +1,5 @@
 // https://leetcode.com/problems/bulb-switcher/
 // 319. Bulb Switcher
-
 pub struct Solution;
 impl Solution {
     pub fn bulb_switch(n: i32) -> i32 {
