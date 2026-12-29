@@ -1,6 +1,6 @@
 // https://leetcode.com/problems/design-event-manager/
 // 3885. Design Event Manager
-struct EventManager {
+pub struct EventManager {
     q: std::collections::BinaryHeap<(i32, std::cmp::Reverse<i32>)>,
     m: std::collections::HashMap<i32, i32>,
 }
@@ -10,7 +10,7 @@ struct EventManager {
  * If you need a mutable reference, change it to `&mut self` instead.
  */
 impl EventManager {
-    fn new(events: Vec<Vec<i32>>) -> Self {
+    pub fn new(events: Vec<Vec<i32>>) -> Self {
         let mut q = std::collections::BinaryHeap::new();
         let mut m = std::collections::HashMap::new();
         for e in events {
@@ -20,12 +20,12 @@ impl EventManager {
         Self { q, m }
     }
 
-    fn update_priority(&mut self, event_id: i32, new_priority: i32) {
+    pub fn update_priority(&mut self, event_id: i32, new_priority: i32) {
         self.q.push((new_priority, std::cmp::Reverse(event_id)));
         self.m.insert(event_id, new_priority);
     }
 
-    fn poll_highest(&mut self) -> i32 {
+    pub fn poll_highest(&mut self) -> i32 {
         while let Some(&(priority, std::cmp::Reverse(event_id))) = self.q.peek() {
             if self.m.get(&event_id).cloned().unwrap_or(-1) != priority {
                 self.q.pop();
