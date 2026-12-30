@@ -23,6 +23,7 @@ pub mod lc_1781;
 pub mod lc_1784;
 pub mod lc_1785;
 pub mod lc_1786;
+pub mod lc_1791;
 pub mod lc_1796;
 pub mod lc_1797;
 pub mod lc_1798;
