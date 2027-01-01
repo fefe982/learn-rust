@@ -1,3 +1,4 @@
+pub mod lc_3900;
 pub mod lc_3901;
 pub mod lc_3903;
 pub mod lc_3904;
